@@ -1,0 +1,24 @@
+# UODAC-D (underwater RGB + pseudo-depth), 4 classes.
+# Pseudo-depth maps are generated offline (see docs/DATASETS.md); layout:
+#   datasets/UODAC/images/{train,val}        (RGB)
+#   datasets/UODAC/images_depth/{train,val}  (pseudo-depth)
+
+path: ./datasets/UODAC
+train: images/train
+val: images/val
+
+modality:
+  rgb: images
+  depth: images_depth
+
+modality_used:
+  - rgb
+  - depth
+
+Xch: 3
+
+names:
+  0: holothurian
+  1: echinus
+  2: scallop
+  3: starfish

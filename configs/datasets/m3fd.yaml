@@ -1,0 +1,27 @@
+# M3FD (RGB + thermal IR), 8:2 split, 6 classes -- main comparison benchmark.
+# Prepare with docs/DATASETS.md; expected layout:
+#   datasets/M3FD/images/{train,val}         (RGB)
+#   datasets/M3FD/images_ir/{train,val}      (IR)
+#   datasets/M3FD/labels/{train,val}         (YOLO txt)
+
+path: ./datasets/M3FD
+train: images/train
+val: images/val
+
+modality:
+  rgb: images
+  thermal: images_ir
+
+modality_used:
+  - rgb
+  - thermal
+
+Xch: 3
+
+names:
+  0: people
+  1: car
+  2: bus
+  3: lamp
+  4: motorcycle
+  5: truck

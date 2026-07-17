@@ -1,0 +1,26 @@
+# DroneVehicle (aerial RGB + thermal IR), 5 classes.
+# Convert with tools/prepare_dronevehicle.py (see docs/DATASETS.md).
+
+path: ./datasets/DroneVehicle
+train: images/train
+val: images/val
+test: images/test
+
+modality:
+  rgb: images
+  thermal: infrared
+
+modality_used:
+  - rgb
+  - thermal
+
+x_modality: thermal
+x_modality_dir: infrared
+Xch: 3
+
+names:
+  0: car
+  1: truck
+  2: bus
+  3: van
+  4: freight_car

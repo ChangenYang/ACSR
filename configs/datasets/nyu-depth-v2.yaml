@@ -1,0 +1,40 @@
+# NYU Depth v2 (indoor RGB + real depth), official det19 protocol
+# (ECCV14 Gupta et al. split, 19 classes, index-aligned to SUN RGB-D det19).
+# Convert with tools/convert_nyu_det19.py (see docs/DATASETS.md).
+
+path: ./datasets/NYU_Depth_v2_det19
+train: images/train
+val: images/val
+
+modality:
+  rgb: images
+  depth: depth
+
+modality_used:
+  - rgb
+  - depth
+
+x_modality: depth
+x_modality_dir: depth
+Xch: 3
+
+names:
+  0: bathtub
+  1: bed
+  2: bookshelf
+  3: box
+  4: chair
+  5: counter
+  6: desk
+  7: door
+  8: dresser
+  9: garbage-bin
+  10: lamp
+  11: monitor
+  12: night-stand
+  13: pillow
+  14: sink
+  15: sofa
+  16: table
+  17: television
+  18: toilet

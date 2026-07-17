@@ -1,0 +1,17 @@
+# Install the PyTorch build matching your CUDA version when needed.
+numpy>=1.23,<2.0
+matplotlib>=3.3
+opencv-python>=4.6,<5.0
+pillow>=9.0
+pyyaml>=6.0
+requests>=2.23
+scipy>=1.9
+torch>=2.0
+torchvision>=0.15
+tqdm>=4.64
+psutil>=5.8
+py-cpuinfo>=9.0
+pandas>=1.5
+seaborn>=0.12
+ultralytics-thop>=2.0
+pycocotools>=2.0.7

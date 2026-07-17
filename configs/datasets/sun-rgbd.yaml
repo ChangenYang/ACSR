@@ -1,0 +1,39 @@
+# SUN RGB-D (indoor RGB + real depth), det19 protocol (19 classes).
+# Convert with tools/convert_sun_rgbd.py (see docs/DATASETS.md).
+
+path: ./datasets/SUN_RGBD
+train: images/train
+val: images/val
+
+modality:
+  rgb: images
+  depth: depth
+
+modality_used:
+  - rgb
+  - depth
+
+x_modality: depth
+x_modality_dir: depth
+Xch: 3
+
+names:
+  0: bathtub
+  1: bed
+  2: bookshelf
+  3: box
+  4: chair
+  5: counter
+  6: desk
+  7: door
+  8: dresser
+  9: garbage_bin
+  10: lamp
+  11: monitor
+  12: night_stand
+  13: pillow
+  14: sink
+  15: sofa
+  16: table
+  17: tv
+  18: toilet

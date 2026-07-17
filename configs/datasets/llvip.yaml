@@ -1,0 +1,19 @@
+# LLVIP (low-light pedestrian, RGB + thermal IR), 1 class.
+# Convert with tools/convert_llvip.py (see docs/DATASETS.md).
+
+path: ./datasets/LLVIP
+train: images/train
+val: images/test
+
+modality:
+  rgb: images
+  thermal: infrared
+
+modality_used:
+  - rgb
+  - thermal
+
+Xch: 3
+
+names:
+  0: person

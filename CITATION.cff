@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use the public RGB-X baseline toolkit."
+title: "ACSR RGB-X Baseline Toolkit"
+type: software
+authors:
+  - family-names: "Yang"
+    given-names: "Changen"
+    email: "24220855100020@hainanu.edu.cn"
+version: 0.2.0
+date-released: 2026-07-17
+license: AGPL-3.0-only
+repository-code: "https://github.com/ChangenYang/ACSR"
