@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/assets/acsr-cover-v2.png" alt="ACSR RGB-X detection examples across six public benchmarks" width="100%">
+</p>
+
 # ACSR RGB-X Baseline Toolkit
 
 <p align="center">
