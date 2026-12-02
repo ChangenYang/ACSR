@@ -1,12 +1,40 @@
 cff-version: 1.2.0
-message: "Please cite this software if you use the public RGB-X baseline toolkit."
-title: "ACSR RGB-X Baseline Toolkit"
+message: "If you use this repository or ACSR in your research, please cite the accompanying Information Fusion article."
+title: "ACSR: Adaptive Cross-Modal State Routing"
 type: software
 authors:
   - family-names: "Yang"
     given-names: "Changen"
-    email: "24220855100020@hainanu.edu.cn"
-version: 0.2.0
-date-released: 2026-07-17
+    email: "ChangenYang@hainanu.edu.cn"
+version: 0.2.1
+date-released: 2026-12-01
 license: AGPL-3.0-only
 repository-code: "https://github.com/ChangenYang/ACSR"
+preferred-citation:
+  type: article
+  title: "Rethinking when, where, and how to fuse: Adaptive cross-modal state routing for condition-dependent multimodal fusion"
+  authors:
+    - family-names: "Yang"
+      given-names: "Changen"
+    - family-names: "Zhang"
+      given-names: "Wei"
+    - family-names: "Hu"
+      given-names: "Zhuhua"
+    - family-names: "Liang"
+      given-names: "Xi"
+    - family-names: "Luo"
+      given-names: "Jian"
+    - family-names: "Jiang"
+      given-names: "Wenhao"
+    - family-names: "Liu"
+      given-names: "Gaosheng"
+    - family-names: "Elazab"
+      given-names: "Ahmed"
+    - family-names: "Zhou"
+      given-names: "Zhi"
+  journal: "Information Fusion"
+  volume: 141
+  year: 2027
+  doi: "10.1016/j.inffus.2026.105024"
+  issn: "1566-2535"
+  url: "https://doi.org/10.1016/j.inffus.2026.105024"

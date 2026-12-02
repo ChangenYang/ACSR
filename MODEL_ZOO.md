@@ -11,10 +11,15 @@ This public repository provides three conventional paired RGB-X baselines.
 The configurations are CPU build-tested by `smoke_test.py`. Research-specific
 architectures and unpublished checkpoints are not included.
 
-## Planned post-acceptance release
+## Post-acceptance core release (in progress)
 
-The trainable implementations of DGSP, SMM-Bridge, ASRR/ASRRSelect, the final
-ACSR-N/S/M configurations, their framework integration, and verification tests
-will be released within 14 calendar days after official article acceptance.
-The current repository date, 2026-07-17, records the initial manuscript
-submission milestone.
+The accompanying article was officially accepted on **2026-11-24** and
+published online on **2026-11-26** in *Information Fusion*, Vol. 141 (2027),
+Article 105024 ([DOI](https://doi.org/10.1016/j.inffus.2026.105024),
+[50-day free Share Link](https://authors.elsevier.com/a/1oCaQ5a7-H2yIb) valid
+until 2027-01-20).
+
+We are currently organizing and verifying the trainable implementations of
+DGSP, SMM-Bridge, ASRR/ASRRSelect, the final ACSR-N/S/M configurations, their
+framework integration, and verification tests for public release (targeted by
+**2026-12-08**, within 14 calendar days after official acceptance).
